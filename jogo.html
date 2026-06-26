@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CK Trivia © | Jogo</title>
+    <link rel="stylesheet" href="jogo.css">
+    <script src="jogo.js" defer></script>
+</head>
+<body>
+    <div class="page-glow"></div>
+
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-box">
+            <img src="Logo CK - Oficial.png" alt="Logo da CK" class="loading-logo">
+            <p id="loadingText">Processando rodada...</p>
+        </div>
+    </div>
+
+    <main class="container">
+        <section class="top-card">
+            <img src="Logo CK - Oficial.png" alt="Logo da CK" class="logo-ck">
+            <div class="title-line">
+                <h1>CK Trivia</h1>
+                <span>©</span>
+            </div>
+            <p class="subtitle">Conhecimentos Gerais | Modelo inspirado em quiz competitivo</p>
+        </section>
+
+        <section class="section-card start-card" id="startCard">
+            <h2>Preparação do Jogador</h2>
+            <label for="playerName">Digite o nome do jogador</label>
+            <input type="text" id="playerName" placeholder="Nome do jogador">
+            <button id="startGameBtn">Iniciar Quiz</button>
+            <p class="help-text">São 12 perguntas. Quanto mais rápido você acertar, mais pontos ganha.</p>
+        </section>
+
+        <section class="section-card quiz-card hidden" id="quizCard">
+            <div class="status-grid">
+                <div class="status-box">
+                    <span>Pergunta</span>
+                    <strong id="questionNumber">1 / 12</strong>
+                </div>
+                <div class="status-box">
+                    <span>Pontuação</span>
+                    <strong id="score">0</strong>
+                </div>
+                <div class="status-box timer-box">
+                    <span>Tempo</span>
+                    <strong id="timer">20</strong>
+                </div>
+            </div>
+
+            <div class="progress-area">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+            <div class="question-panel">
+                <p class="question-text" id="questionText">Pergunta carregada aqui.</p>
+            </div>
+
+            <div class="options-grid" id="optionsGrid"></div>
+
+            <div class="feedback-box" id="feedbackBox">Escolha uma alternativa para continuar.</div>
+        </section>
+    </main>
+</body>
+</html>

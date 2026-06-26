@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CK Trivia © | Resultado</title>
+    <link rel="stylesheet" href="resultado.css">
+    <script src="resultado.js" defer></script>
+</head>
+<body>
+    <div class="page-glow"></div>
+
+    <main class="container">
+        <section class="hero-card">
+            <img src="Logo CK - Oficial.png" alt="Logo da CK" class="logo-ck">
+            <div class="brand-line">
+                <h1>CK Trivia</h1>
+                <span>©</span>
+            </div>
+            <p class="subtitle">Resultado Final do Jogador</p>
+        </section>
+
+        <section class="section-card result-card">
+            <h2>Desempenho</h2>
+            <div class="result-grid">
+                <div class="result-box">
+                    <span>Jogador</span>
+                    <strong id="playerResult">-</strong>
+                </div>
+                <div class="result-box">
+                    <span>Pontuação</span>
+                    <strong id="scoreResult">0</strong>
+                </div>
+                <div class="result-box">
+                    <span>Acertos</span>
+                    <strong id="hitsResult">0 / 12</strong>
+                </div>
+                <div class="result-box">
+                    <span>Aproveitamento</span>
+                    <strong id="rateResult">0%</strong>
+                </div>
+            </div>
+            <div class="message-box" id="messageBox">Mensagem final do desempenho.</div>
+        </section>
+
+        <section class="section-card ranking-card">
+            <h2>Ranking Local</h2>
+            <div class="ranking-list" id="rankingList"></div>
+        </section>
+
+        <section class="section-card actions-card">
+            <div class="button-grid">
+                <button id="playAgainBtn">Jogar Novamente</button>
+                <button id="homeBtn" class="secondary-btn">Voltar ao Início</button>
+                <button id="clearRankingBtn" class="secondary-btn">Limpar Ranking</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

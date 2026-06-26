@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CK Trivia © | Início</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <div class="page-glow"></div>
+
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-box">
+            <img src="Logo CK - Oficial.png" alt="Logo da CK" class="loading-logo">
+            <p>Preparando o CK Trivia...</p>
+        </div>
+    </div>
+
+    <main class="container">
+        <section class="hero-card">
+            <img src="Logo CK - Oficial.png" alt="Logo da CK" class="logo-ck">
+            <div class="brand-line">
+                <span class="brand-text">CK Trivia</span>
+                <span class="brand-symbol">©</span>
+            </div>
+            <h1>Quiz de Conhecimentos Gerais</h1>
+            <p class="subtitle">Projeto acadêmico da disciplina de Interfaces Web</p>
+
+            <div class="class-box">
+                <span>Turma:</span>
+                <strong>2° M-Tec Infoweb</strong>
+            </div>
+
+            <div class="teachers-box">
+                <span>Professores:</span>
+                <strong>Daniel Rondini Gussoni e Clayton de Almeida Souza</strong>
+            </div>
+
+            <section class="members-card">
+                <h2>Autoria de:</h2>
+                <ul>
+                    Gustavo Oliveira dos Santos
+                </ul>
+            </section>
+
+            <div class="button-area">
+                <button id="tutorialBtn">Tutorial Básico</button>
+                <button id="startBtn" class="primary-btn">Entrar no Jogo</button>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal-overlay hidden" id="tutorialModal">
+        <div class="modal-box">
+            <button class="close-modal" id="closeTutorial">×</button>
+            <h2>Como jogar</h2>
+            <ol>
+                <li>Na próxima tela, digite o nome do jogador.</li>
+                <li>Em cada rodada, o sistema sorteia 12 perguntas entre várias opções.</li>
+                <li>Cada pergunta possui 4 alternativas.</li>
+                <li>Responda antes que o tempo termine.</li>
+                <li>Quanto mais rápido você acertar, mais pontos ganha no CK Trivia.</li>
+                <li>No final, seu resultado entra no ranking local.</li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>
